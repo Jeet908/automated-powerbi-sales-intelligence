@@ -1,5 +1,7 @@
 # 📊 Executive Pitch Deck: Enterprise Sales & Profitability Intelligence
-**Uncovering $285,000 in Margin Leakage Across 25,000 Multi-Region Transactions**
+**How Discounts Cost $380,000 in Margin Across 25,000 Simulated Transactions**
+
+> **Sample data:** a portfolio case study on simulated transactions. No real company is involved.
 
 * **Lead Analyst:** Sourojit Kar  
 * **Target Audience:** C-Suite Leadership, VP of Sales, Head of Business Operations  
@@ -8,19 +10,19 @@
 
 ---
 
-## 📑 Slide 1: Engagement Brief & Scope
-- **Gross Sales Modeled:** $4,210,000 across 3 consecutive years (2022–2024).
-- **Transaction Volume:** 25,000 retail records spanning 500 accounts and 11 core SKUs.
-- **Geographic Footprint:** 6 international operational territories (North America, Central Europe, UK, South Asia, East Asia).
-- **Core Mission:** Eliminate 48-hour manual spreadsheet reporting latency and identify hidden margin diluters across regional channels.
+## 📑 Slide 1: Brief & Scope
+- **Net Revenue Modeled:** $8,698,370 across 3 years (2022–2024).
+- **Transaction Volume:** 25,000 simulated retail records, 500 accounts and 11 SKUs.
+- **Geographic Footprint:** 6 territories (US-East, US-West, Central Europe, UK & Ireland, South Asia, East Asia).
+- **Core Question:** Sales are flat, so what is moving profit margin?
 
 ---
 
-## 📉 Slide 2: The Business Crisis — The Top-Line Illusion
-- **The Core Paradox:** Gross revenue grew by **+14% YoY**, yet net operating profit margin stagnated at 21.4%.
-- **Root Cause 1: 48-Hour Reporting Latency:** Weekly Monday sales reports required 2 full days of manual CSV aggregation, leaving leaders blind to mid-week profit decay.
-- **Root Cause 2: Discretionary Discounting:** Regional sales managers applied promotional discounts up to 20% to meet volume quotas, actively destroying bottom-line margin.
-- **Root Cause 3: The Aggregate Trap:** High-level blended reporting concealed loss-making regional SKUs behind top-performing categories.
+## 📉 Slide 2: The Question — Flat Sales, Thinner Margin
+- **Sales are flat:** Net revenue changed by **-2.4%** in 2023 and **+2.8%** in 2024.
+- **Margin is below its potential:** The blended margin is **44.6%**. At full price it would be **47.0%**.
+- **Discounting is common:** 10,035 of 25,000 orders (40%) carried a discount of 5% to 20%.
+- **Totals hide it:** A blended margin does not show which discount levels do the damage.
 
 ---
 
@@ -41,52 +43,58 @@ erDiagram
 
 ---
 
-## 📈 Slide 4: Macro Performance Trajectory & Key Metrics
-- **Total Net Revenue:** $4,210,000
-- **Realized Gross Profit:** $1,024,500
-- **Blended Profit Margin:** 24.3%
-- **Average Order Value (AOV):** $168.40
+## 📈 Slide 4: Performance Overview & Key Metrics
+- **Total Net Revenue:** $8,698,370
+- **Total Profit:** $3,883,101
+- **Blended Profit Margin:** 44.6%
+- **Average Order Value (AOV):** $347.93
 - **Time-Intelligence Takeaways:**
-  - **Q4 Seasonality Peak:** November and December generated 28.5% of annual revenue, driven by consumer electronics demand.
-  - **Q2 Replenishment Lag:** European territory revenue contracted by 8.4% due to off-peak replenishment and inventory staging bottlenecks.
+  - **No strong seasonality:** Each quarter brings in 24% to 26% of revenue.
+  - **Stable margin:** 44.7% in 2022 and 2023, and 44.5% in 2024.
 
 ---
 
-## 🔍 Slide 5: The Discovery — The Margin Leakage Trap
-Through a multi-dimensional **Profit Margin % vs. Order Volume** scatter quadrant, we uncovered a critical operational blind spot:
+## 🔍 Slide 5: The Finding — Discounts Are the Leak
+| Discount | Orders | Net Revenue | Profit Margin |
+| :--- | ---: | ---: | ---: |
+| None | 14,965 | $5,450,719 | **47.0%** |
+| 5% | 3,763 | $1,270,153 | 44.2% |
+| 10% | 3,016 | $978,991 | 41.3% |
+| 15% | 1,973 | $617,267 | 37.2% |
+| 20% | 1,283 | $381,240 | **33.3%** |
 
-1. **The Cash Cow:** Technology & Displays (27" Smart Displays, Audio Gear) delivered a stellar **33.3% net profit margin** with low discount sensitivity.
-2. **The Profit Bleeder:** Consumer Peripherals & Accessories (Thunderbolt Hubs, Wireless Charging Pads) drove **32% of total order volume**, but margins collapsed to **14.2%** due to unmonitored 15%–20% bundling discounts.
-3. **Quantified Impact:** Over **$115,000 was lost annually** by subsidizing high-volume sales that delivered zero incremental net profit.
-
----
-
-## 🌍 Slide 6: Geospatial Contribution & Customer Segmentation
-- **Regional Profit Drivers:** **US-West and Central Europe** served as corporate profit pillars, generating **42.4% of total net operating profit**.
-- **Regional Profit Drag:** **UK & Ireland** experienced a 4.1% margin drag caused by elevated freight costs and aggressive local promotional discounting.
-- **Customer Segmentation Economics:**
-  - **Corporate B2B (30% of accounts):** Highest average order value ($340 AOV) and lowest return rate.
-  - **Direct Consumers (55%):** High volume, but accounted for 78% of all discounted transactions.
+1. **Total cost:** Discounts gave away **$379,867** over three years.
+2. **Concentration:** The 3,256 orders at 15% or 20% off (13% of orders) account for **$204,240** of it, or 54%.
+3. **Most exposed product:** The 27" Smart Monitor has the lowest margin (**30.4%**) but brings in 22% of revenue.
 
 ---
 
-## 💡 Slide 7: Strategic Recommendations & Financial ROI
-We modeled 3 actionable operational interventions based on the dashboard findings:
+## 🌍 Slide 6: Region & Customer Segment
+- **Regions are even:** Margins run from **44.4% to 44.9%** across all six territories.
+- **Segments are even too:**
+  - **Consumer (270 accounts):** 53.4% of revenue, 44.7% margin.
+  - **Corporate (153 accounts):** 31.3% of revenue, 44.6% margin, highest AOV ($353).
+  - **Small Business (77 accounts):** 15.3% of revenue, 44.4% margin.
+- **What it means:** Discount level and product mix explain margin here. Region and segment do not.
 
-| Recommendation | Operational Action | Projected Financial Impact |
+---
+
+## 💡 Slide 7: Recommendations & Estimated Impact
+
+| Recommendation | Action | Estimated Impact |
 | :--- | :--- | :--- |
-| **1. Discount Capping Policy** | Enforce a strict 5% discount ceiling on peripheral accessories. | **+$115,000** Annualized Profit Recapture |
-| **2. Inventory Reallocation** | Shift 20% of stagnant European stock buffers to high-demand US-West. | **+$170,000** Incremental Gross Sales |
-| **3. Automated Governance** | Deploy dynamic Power BI alerts flagging any territory margin < 20%. | **100% Zero Delay** Real-Time Oversight |
+| **1. Cap discounts at 5%** | Require approval above 5%. | **About $198,000** over three years (about $66,000 a year) |
+| **2. Or cap at 10%** | A softer version of the same rule. | **About $84,000** over three years |
+| **3. Track margin by discount level** | Add the view to the monthly review. | Not estimated |
 
-**Total Projected Annualized ROI: +$285,000 in bottom-line recovery.**
+**Assumption:** sales volume stays the same after the cap. Options 1 and 2 are alternatives, so do not add them together.
 
 ---
 
 ## 🛠️ Slide 8: Technical Audit & Reproducibility
 The entire business intelligence pipeline is version-controlled and reproducible:
-- **PBIX Model:** Includes 3 interactive drill-through pages and custom corporate theming.
-- **DAX Master Dictionary:** Contains 11 fully validated measures (`CALCULATE`, `SAMEPERIODLASTYEAR`, `TOTALYTD`, `SWITCH`).
+- **Data:** Simulated by `generate_bi_data.py` with a fixed random seed.
+- **DAX Master Dictionary:** Contains 11 measures (`CALCULATE`, `SAMEPERIODLASTYEAR`, `TOTALYTD`, `SWITCH`).
 - **Live Code & Schemas:** [github.com/Jeet908/automated-powerbi-sales-intelligence](https://github.com/Jeet908/automated-powerbi-sales-intelligence)
 
 ---

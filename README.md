@@ -7,6 +7,8 @@
 
 An enterprise-scale Power BI business intelligence system modeling 25,000+ multi-regional retail transactions to monitor net revenue, profit margins, and Year-over-Year (YoY) velocity without manual reporting overhead.
 
+> **Sample data:** this is a portfolio project. All transactions, customers and results are simulated by `generate_bi_data.py`; no real company is involved.
+
 ---
 
 ## 🎯 Executive Case Study & Pitch Deck
@@ -16,9 +18,10 @@ An enterprise-scale Power BI business intelligence system modeling 25,000+ multi
 > - 🖨️ **[Printable Corporate Pitch Deck (HTML / PDF)](presentation/Executive_Pitch_Deck.html)** *(Open in Chrome/Edge &rarr; Print to PDF)*
 
 ### The Business Discovery in 60 Seconds:
-- **The Challenge:** While top-line gross sales expanded by **+14% YoY**, operating margins stagnated at 21.4% due to a 48-hour manual reporting lag and discretionary promotional discounting.
-- **The Solution:** Engineered an automated Power BI Star Schema connecting 25k transactions across 6 global territories with 10+ time-intelligence DAX measures.
-- **The Impact:** Isolated a **6.8% margin leakage** in heavily discounted accessory lines and delivered 3 strategic recommendations projected to **recapture $285,000 in bottom-line profit**.
+- **The Question:** In a simulated retailer with $8.70M in net revenue over 2022-2024, sales are flat (-2.4% in 2023, +2.8% in 2024). Where does margin go?
+- **The Solution:** A Power BI star schema linking 25,000 transactions across 6 territories, with 11 DAX measures including time intelligence.
+- **The Finding:** Discounts cost **$380K** over three years and cut profit margin from **47.0% to 44.6%**. Orders at 20% off earned 33.3%.
+- **The Recommendation:** Capping discounts at 5% would have kept about **$198K** over the three years, assuming the same sales volume.
 
 ---
 
